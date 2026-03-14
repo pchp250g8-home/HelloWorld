@@ -1,4 +1,4 @@
-HelloWorld. Java tutorials. GUI Application. Swing Library. Simple Input/Output. 
+HelloWorld. Java tutorials. GUI Application. Swing Library. Simple Input/Output.
 The program does the following:
   1. Creates a dialog box (form) with two buttons on it and a dialog box (form) "About the program".
   2. Starts a cycle of processing messages (events) from the user or the operating system.
